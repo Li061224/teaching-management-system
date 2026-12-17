@@ -2,6 +2,10 @@
 
 《软件工程》课程设计配套的可运行系统：**Express + SQLite 后端 REST API + 原生 JS 单页前端**，含管理员 / 教师 / 学生三种角色的完整业务闭环。
 
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Li061224/teaching-management-system)
+
+> 点上面的按钮即可一键部署到自己的 Vercel 账号，拿到公网演示地址。
+
 ## 技术栈
 
 | 层 | 技术 |
